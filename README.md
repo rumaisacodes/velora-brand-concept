@@ -24,4 +24,4 @@ neutral colors and classic typography.
 
 ## Preview
 
-![Velora Beauty Poster](VELORA BEAUTY2.png)
+![Velora Beauty Poster](poster.png)
