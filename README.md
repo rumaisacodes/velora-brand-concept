@@ -21,7 +21,3 @@ neutral colors and classic typography.
 - Typography
 - Visual Hierarchy
 - Color Theory
-
-## Preview
-
-![Velora Beauty Poster](poster.png)
